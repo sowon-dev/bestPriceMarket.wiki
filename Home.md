@@ -18,5 +18,9 @@ ex)
 PR은 기능단위로 진행합니다.
 rebase 대신 merge 사용합니다.
 
+## 💻 주요 회의록
+1. [201014 첫회의](https://github.com/sowon-dev/danenaShop/wiki/201014-%EC%B2%AB%ED%9A%8C%EC%9D%98)
+
+
 <br>
 p.s. 이렇게 만난 것도 인연인데 다같이 힘내서 서로 윈윈하는 결과 만들어가요!😁by sowon-dev
