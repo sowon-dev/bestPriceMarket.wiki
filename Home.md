@@ -48,9 +48,9 @@ rebase 대신 merge 사용합니다.
 
 <br><br>
 ## 💻 주요 회의록
-1. [201013 첫회의 : 팀주제선정, 커뮤니케이션툴선정, 디자인패턴선정, 페어선정, Q.CSS](https://github.com/sowon-dev/danenaShop/wiki/201013-%EC%B2%AB%ED%9A%8C%EC%9D%98-:-Q.CSS)
-1. [201014 첫피드백후 회의 : Q.주제재선정](https://github.com/sowon-dev/danenaShop/wiki/201014-%EC%B2%AB%ED%94%BC%EB%93%9C%EB%B0%B1-%ED%9B%84-%ED%9A%8C%EC%9D%98--Q.)
-
+1. [201013 킥오프 : 팀주제선정, 커뮤니케이션툴선정, 디자인패턴선정, 페어선정, Q.CSS](https://github.com/sowon-dev/danenaShop/wiki/201013-%EC%B2%AB%ED%9A%8C%EC%9D%98-:-Q.CSS)
+1. [201014 주제 재선정](https://github.com/sowon-dev/danenaShop/wiki/201014-%EC%B2%AB%ED%94%BC%EB%93%9C%EB%B0%B1-%ED%9B%84-%ED%9A%8C%EC%9D%98--Q.)
+1. [201015 최종주제선정, 프로젝트이름, 템플릿, 정기 오프라인 회의 요일 정하기](https://github.com/sowon-dev/danenaShop/wiki/201015-%EC%84%B8%EB%B2%88%EC%A7%B8%ED%9A%8C%EC%9D%98%EB%A1%9D-:-%EC%B5%9C%EC%A2%85%EC%A3%BC%EC%A0%9C%EC%84%A0%EC%A0%95,-%ED%95%84%EC%88%98%EA%B8%B0%EB%8A%A5%EA%B2%B0%EC%A0%95)
 
 <br><br>
 p.s. 이렇게 만난 것도 인연인데 다같이 힘내서 서로 윈윈하는 결과 만들어가요!😁by sowon-dev
