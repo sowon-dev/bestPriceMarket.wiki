@@ -51,3 +51,7 @@ rebase 대신 merge 사용합니다.
 1. [201013 킥오프 : CSS템플릿](https://github.com/sowon-dev/danenaShop/wiki/201013-%EC%B2%AB%ED%9A%8C%EC%9D%98-:-Q.CSS)
 1. [201014 두번째회의 : 하고싶은기능과 차별성있는 구체화된 주제](https://github.com/sowon-dev/danenaShop/wiki/201014-%EB%91%90%EB%B2%88%EC%A7%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 1. [201015 세번째회의 : 프로젝트이름, 템플릿, 정기 오프라인 회의 요일 정하기](https://github.com/sowon-dev/danenaShop/wiki/201015-%EC%84%B8%EB%B2%88%EC%A7%B8%ED%9A%8C%EC%9D%98%EB%A1%9D-:-%EC%B5%9C%EC%A2%85%EC%A3%BC%EC%A0%9C%EC%84%A0%EC%A0%95,-%ED%95%84%EC%88%98%EA%B8%B0%EB%8A%A5%EA%B2%B0%EC%A0%95)
+
+
+<br><br>
+p.s. 이렇게 만난 것도 인연인데 다같이 힘내서 서로 윈윈하는 결과 만들어가요!😁by sowon-dev
