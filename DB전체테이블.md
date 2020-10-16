@@ -1,6 +1,6 @@
 ## 소원+태훈
 - 레이아웃별 기능 : https://docs.google.com/presentation/d/1-XgtYXgr7idsXmHlqSGEsJuyqjZAc3NpXAGse_jHKrM/edit?usp=sharing
-
+> 엑세스 요청해주세요~  읽기랑 댓글달 수 있는 권한드릴게요!
 
 
 
