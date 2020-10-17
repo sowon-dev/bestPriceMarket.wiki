@@ -1,5 +1,5 @@
 ## 소원+태훈
-- 스토리보드 및 기능 : https://docs.google.com/presentation/d/1-XgtYXgr7idsXmHlqSGEsJuyqjZAc3NpXAGse_jHKrM/edit?usp=sharing
+- 스토리보드(필요한 게시판과 기능 계획) : https://docs.google.com/presentation/d/1-XgtYXgr7idsXmHlqSGEsJuyqjZAc3NpXAGse_jHKrM/edit?usp=sharing
 > 엑세스 요청해주세요~  읽기랑 댓글달 수 있는 권한드릴게요!
 - DB테이블 : 진행중
 
