@@ -16,7 +16,7 @@
 ***
 ## 재원+태준
 
-
+- 스토리보드(필요한 게시판과 기능 계획) : https://docs.google.com/presentation/d/1DmpA3L4W8J1miUHyDsmvJFlplArFYvvmXQmtgS22TWs/edit#slide=id.p1
 
 
 
