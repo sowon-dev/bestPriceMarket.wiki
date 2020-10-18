@@ -22,7 +22,7 @@
 
 ***
 ## 성연+현석
-- 기능/스토리보드 와 DB테이블 : https://docs.google.com/spreadsheets/d/1HOJ3Bv12zFl0tNkGk9oqS7AzcBZpJu9LWz4zANqenlk/edit?usp=sharing
+- 기능/스토리보드 와 DB테이블 : https://docs.google.com/spreadsheets/d/1HOJ3Bv12zFl0tNkGk9oqS7AzcBZpJu9LWz4zANqenlk/edit?usp=sharing<   
   (전체 공개인데 안보이시면 말씀해주세요)
 
 
