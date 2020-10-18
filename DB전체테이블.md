@@ -7,7 +7,7 @@
 ***
 ## 지은+정현
 
-
+- 스토리보드, DB테이블 : https://docs.google.com/presentation/d/11siAhjHqxicSE2bbXmQTojRmgir75MBr/edit#slide=id.p1
 
 
 
