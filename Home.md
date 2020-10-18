@@ -25,7 +25,16 @@
 > 1. 드래그를 통해 진행사항 업데이트.(To do, WIP, Done 중 선택)
 > 1. 추가 기술은 자신의 팀에 `+` 버튼을 눌러 자세히 적어서 추가합니다.
 4. DB테이블은 팀전체가 함께 구상합니다.
+5. Tool버전 일치하는 지 확인 후 작업합니다.
+```bash
+//java 버전확인 =>
+$ java --version
 
+//STS 버전확인 => 
+
+//MySQL 버전확인 => Ver 8.0.21 for Win64 on x
+$ mysql --version
+```
 
 
 <br><br>
