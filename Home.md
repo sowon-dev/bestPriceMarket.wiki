@@ -27,7 +27,7 @@
 
 
 <br><br>
-## 💻 Tool버전
+## 💻 Tool 버전 통일
 - [STS 설치 및 기본 설정 하는 법](https://sowon-dev.github.io/2020/10/06/201007spring-1/)
 
 ```bash
@@ -35,6 +35,7 @@
 $ java --version
 
 //STS 버전확인 => 
+pox.xml의 Dependencies태그의 version확인
 
 //MySQL 버전확인 => Ver 8.0.21 for Win64 on x
 $ mysql --version
