@@ -37,7 +37,7 @@ $ java -version
 //STS 버전확인 => 4.3.8
 pox.xml의 Dependencies태그의 version확인
 
-//MySQL 버전확인 =>  Ver 14.14 Distrib
+//MySQL 버전확인 =>  Ver 14.14 Distrib 5.6.48
 $ mysql --version
 ```
 
