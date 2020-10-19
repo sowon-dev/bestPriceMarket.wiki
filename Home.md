@@ -31,10 +31,10 @@
 - [STS 설치 및 기본 설정 하는 법](https://sowon-dev.github.io/2020/10/06/201007spring-1/)
 
 ```bash
-//java 버전확인 =>
-$ java --version
+//java 버전확인 => java version "1.8.0_151"
+$ java -version
 
-//STS 버전확인 => 
+//STS 버전확인 => 4.3.8
 pox.xml의 Dependencies태그의 version확인
 
 //MySQL 버전확인 => Ver 8.0.21 for Win64 on x
