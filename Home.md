@@ -67,7 +67,7 @@ rebase 대신 merge 사용합니다.
 1. [201014 두번째회의 : 하고싶은 기능 래퍼런스](https://github.com/sowon-dev/danenaShop/wiki/201014-%EB%91%90%EB%B2%88%EC%A7%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D-:-%ED%95%98%EA%B3%A0%EC%8B%B6%EC%9D%80%EA%B8%B0%EB%8A%A5)
 1. [201015 세번째회의 : 프로젝트이름, 파트장](https://github.com/sowon-dev/danenaShop/wiki/201015-%EC%84%B8%EB%B2%88%EC%A7%B8%ED%9A%8C%EC%9D%98%EB%A1%9D-:-%EC%B5%9C%EC%A2%85%EC%A3%BC%EC%A0%9C%EC%84%A0%EC%A0%95,-%ED%95%84%EC%88%98%EA%B8%B0%EB%8A%A5%EA%B2%B0%EC%A0%95)
 1. [DB전체테이블](https://github.com/sowon-dev/danenaShop/wiki/DB%EC%A0%84%EC%B2%B4%ED%85%8C%EC%9D%B4%EB%B8%94)
-
+1. [201020 네번째회의 : ](https://github.com/sowon-dev/bestPriceMarket/wiki/201020-4%EB%B2%88%EC%A7%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 <br><br>
 p.s. 이렇게 만난 것도 인연인데 다같이 힘내서 서로 윈윈하는 결과 만들어가요!😁by sowon-dev
