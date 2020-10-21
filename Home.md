@@ -31,7 +31,7 @@
 - [STS 설치 및 기본 설정 하는 법](https://sowon-dev.github.io/2020/10/06/201007spring-1/)
 
 ```bash
-//java 버전확인 => java version "1.8.0_151"
+//java 버전확인 => java version "1.8.0"
 $ java -version
 
 //STS 버전확인 => 4.3.8
