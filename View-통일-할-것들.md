@@ -1,4 +1,4 @@
-1. 전체 사용 색상 (배경색)
+![](https://imgur.com/8BKFv8D)1. 전체 사용 색상 (배경색)
 
 2. 
 - 버튼색상 : #ffffff  <img src="https://imgur.com/8BKFv8D"></img>
