@@ -2,6 +2,7 @@
    
 2. 버튼 관련 색상   
 https://i.imgur.com/wiMYibQ.gif
+![](https://i.imgur.com/wiMYibQ.gif)
 - 버튼색상 : 검정색 (#000000)   
 - 버튼안의 글자색상 : 흰색 (#ffffff)   
 - 마우스 오버시 버튼색상 : 선색 - 검정색 (#000000) 내부 - 흰색 (#ffffff)    
