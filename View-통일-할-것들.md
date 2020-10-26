@@ -6,7 +6,7 @@
 - 마우스 오버시 버튼색상 : 선색 - 검정색 (#000000) 내부 - 흰색 (#ffffff)    
 - 마우스 오버시 글자색상 : 검정색 (#000000)   
 
-'''   
+```   
 .btn {
     border-radius: 4px;
     background: #212529;
@@ -23,4 +23,4 @@
     color: #212529;
     text-decoration: none;
 }
-'''   
+```  
