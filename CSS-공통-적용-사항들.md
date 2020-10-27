@@ -33,7 +33,7 @@
 3. 본문 크기 - width : 900px   
 아래는 css파일이 웹상에 있어 수정이 불가한 경우에 참고하시면 됩니다.   
 본문이 container로 덮혀 있을 경우라 가정한 경우입니다.    
-<head></head> 사이에 넣어주시면 됩니다.   
+<head></head> 사이에 넣어주시면 됩니다.      
 ``` 
   <style type="text/css">
      .container{
