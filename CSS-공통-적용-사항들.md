@@ -37,7 +37,7 @@
 ``` 
   <style type="text/css">
      .container{
-        width : 900px;
+        width : 900px !important;
      }
   </style>
 ``` 
