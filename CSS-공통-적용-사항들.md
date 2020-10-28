@@ -11,7 +11,8 @@
 
 아래는 기본적인 버튼 css입니다.   
 색깔은 변경하지 마시고 크기 등 필요에 따라 수정하여 사용하시면 됩니다.
-```   
+``` 
+  <style type="text/css">  
 .btn {
     border-radius: 4px; 
     background: #212529;
@@ -28,6 +29,7 @@
     color: #212529;
     text-decoration: none;
 }
+</style>
 ```  
    
 3. 본문 크기 - width : 900px   
