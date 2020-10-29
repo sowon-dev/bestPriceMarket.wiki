@@ -24,7 +24,8 @@
 > 1. 드래그를 통해 진행사항 업데이트.(To do, WIP, Done 중 선택)
 > 1. 추가 기술은 자신의 팀에 `+` 버튼을 눌러 자세히 적어서 추가합니다.
 4. DB테이블은 팀전체가 함께 구상합니다.
-
+5. 회의록은 오른쪽 사이드바에서 날짜별로 업로드합니다
+6. [DB Rule]()
 
 <br><br>
 ## 💻 Tool 버전 통일
@@ -66,13 +67,6 @@ ex)
 ## 💻 PR Rule
 PR은 기능단위로 진행합니다.
 rebase 대신 merge 사용합니다.
-
-
-<br><br>
-## 💻 주요 회의록
-1. [201014 두번째회의 : 하고싶은 기능 래퍼런스](https://github.com/sowon-dev/danenaShop/wiki/201014-%EB%91%90%EB%B2%88%EC%A7%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D-:-%ED%95%98%EA%B3%A0%EC%8B%B6%EC%9D%80%EA%B8%B0%EB%8A%A5)
-1. [201020 네번째회의 : 통합 스토리보드 및 DB테이블 ](https://github.com/sowon-dev/bestPriceMarket/wiki/201020-%EB%84%A4%EB%B2%88%EC%A7%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D-:-%ED%86%B5%ED%95%A9%EC%8A%A4%ED%86%A0%EB%A6%AC%EB%B3%B4%EB%93%9C-%EB%B0%8F-DB%ED%85%8C%EC%9D%B4%EB%B8%94)
-1. [프로젝트 다운받는 방법](https://github.com/sowon-dev/bestPriceMarket/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%8B%A4%EC%9A%B4%EB%B0%9B%EB%8A%94%EB%B0%A9%EB%B2%95)
 
 
 <br><br>
