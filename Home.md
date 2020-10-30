@@ -56,6 +56,23 @@ ex)
 "[로그인]유효성확인"
 ```
 
+- 커밋하면 안 되는 파일 => 수정하셨다면 구글 공용 폴더에 업로드 후 공지해주세요
+
+```
+pom.xml
+sevlet-context.xml
+root-context.xml
+```
+
+- 공용파일 수정하신 경우 rebase 꼭 해주세요!
+
+```
+top.jsp
+bottom.jsp
+main.jsp  
+등등
+```
+
 
 <br><br>
 ## 💻 Branch Rule
