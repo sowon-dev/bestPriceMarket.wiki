@@ -33,7 +33,7 @@
 ```  
    
 3. 본문 크기 - width : 900px   
-아래는 css파일이 웹상에 있어 수정이 불가한 경우에 참고하시면 됩니다.   
+- 아래는 css파일이 웹상에 있어 수정이 불가한 경우에 참고하시면 됩니다.   
 본문이 container로 덮혀 있을 경우라 가정한 경우입니다.    
 &lt;head&gt;&lt;/head&gt; 사이에 넣어주시면 됩니다.      
 ``` 
@@ -46,8 +46,8 @@
    
 4. 페이징 처리   
 ![](https://i.imgur.com/6cyn5WR.gif)   
-아래의 소스코드를 뷰페이지에 붙여넣으시면 위 사진과 같은 페이징 CSS가 적용됩니다.
-적용되지 않는다면 기본 bootstrap이 적용되지 않은 경우로 https://getbootstrap.com/docs/4.5/getting-started/download/ 이 경로에서 다운받기 바랍니다.(제일 위에것)   
+- 아래의 소스코드를 뷰페이지에 붙여넣으시면 위 사진과 같은 페이징 CSS가 적용됩니다.   
+- 적용되지 않는다면 기본 bootstrap이 적용되지 않은 경우로 https://getbootstrap.com/docs/4.5/getting-started/download/ 이 경로에서 다운받기 바랍니다.(제일 위에것)   
 ```   
 <ul class="pagination justify-content-center">
    <li class="page-item"><a class="page-link" href="#">Previous</a></li>
