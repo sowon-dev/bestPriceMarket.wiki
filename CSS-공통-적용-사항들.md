@@ -45,7 +45,7 @@
 ``` 
    
 4. 페이징 처리   
-![](https://i.imgur.com/PPHHCOO.png)
+![](https://i.imgur.com/6cyn5WR.gif)   
 아래의 소스코드를 뷰페이지에 붙여넣으시면 위 사진과 같은 페이징 CSS가 적용됩니다.
 적용되지 않는다면 기본 bootstrap이 적용되지 않은 경우로 https://getbootstrap.com/docs/4.5/getting-started/download/ 이 경로에서 다운받기 바랍니다.(제일 위에것)   
 ```   
