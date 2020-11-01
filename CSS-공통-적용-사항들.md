@@ -43,3 +43,18 @@
      }
   </style>
 ``` 
+   
+4. 페이징 처리   
+아래와 같이 적용하면 페이지 번호 CSS가 나옵니다.   
+적용되지 않는다면 기본 bootstrap이 적용되지 않은 경우로 https://getbootstrap.com/docs/4.5/getting-started/download/ 이 경로에서 다운받기 바랍니다.(제일 위에것)   
+```   
+<ul class="pagination justify-content-center">
+   <li class="page-item"><a class="page-link" href="#">Previous</a></li>
+   <li class="page-item"><a class="page-link" href="#">1</a></li>
+   <li class="page-item"><a class="page-link" href="#">2</a></li>
+   <li class="page-item"><a class="page-link" href="#">3</a></li>
+   <li class="page-item"><a class="page-link" href="#">4</a></li>
+   <li class="page-item"><a class="page-link" href="#">5</a></li>
+   <li class="page-item"><a class="page-link" href="#">Next</a></li>
+</ul>
+```
