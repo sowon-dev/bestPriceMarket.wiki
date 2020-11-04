@@ -59,3 +59,6 @@
    <li class="page-item"><a class="page-link" href="#">Next</a></li>
 </ul>
 ```
+
+5. CSS 아이콘 참고할 때
+https://fontawesome.com/
