@@ -38,8 +38,8 @@
 background컬러와 border컬러를 아래와 같이 개별적으로 변경해주세요.
 
 ```
-background:#아래컬러;
-border: sliod 2px #아래컬러;
+background: #아래컬러;
+border: solid 2px #아래컬러;
 ```
 
 ```
