@@ -15,3 +15,5 @@
 1. (소원 답변👍) 회원가입, 상품등록, 문의하기 등 모든 글쓰기에 한글입력을 했을때 한글이 출력되지않습니다.(나만그런가?) => 모든 글쓰기에서 방금 테스트해봤는데 한글 출력잘됩니다. DB에 혹시 `?`가 있나요? 그렇다면 [물음표 출력시 해결방법 링크](https://github.com/sowon-dev/bestPriceMarket/wiki/%EC%98%A4%EB%A5%98-%EA%B3%B5%EC%9C%A0-%EB%B0%8F-%ED%95%B4%EA%B2%B0%EB%B0%A9%EB%B2%95#1-mysql-db-%ED%95%9C%EA%B8%80%EC%9D%B4-%EB%A1%9C-%EC%B6%9C%EB%A0%A5%EB%90%A0%EB%95%8C-%ED%95%9C%EA%B8%80%EA%B9%A8%EC%B9%A8-%ED%95%B4%EA%B2%B0%EB%B0%A9%EB%B2%95)를 참고하세요
 
 1. 페이스북 SNS버튼 공유를 누르면 `Parameter 'href' should represent a valid URL`라고 뜨며 오류페이지가 발생합니다. -> 태준님
+
+1. 회원 비밀번호 변경할때 기존비밀번호를 제외한 다른 비밀번호를 입력하라는 제어문이 있으면 좋겠습니다.
